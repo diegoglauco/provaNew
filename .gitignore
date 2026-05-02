@@ -1,0 +1,62 @@
+
+# =========================
+# .NET / Build
+# =========================
+bin/
+obj/
+out/
+
+# =========================
+# User files (VS / VSCode)
+# =========================
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# =========================
+# Logs / runtime
+# =========================
+*.log
+*.tlog
+*.cache
+
+# =========================
+# Test results
+# =========================
+TestResults/
+*.trx
+coverage/
+*.coverage
+*.coveragexml
+
+# =========================
+# Publish / deploy
+# =========================
+publish/
+*.publishsettings
+
+# =========================
+# Windows / system
+# =========================
+Thumbs.db
+Desktop.ini
+
+# =========================
+# NuGet
+# =========================
+*.nupkg
+.nuget/
+packages/
+
+# =========================
+# Rider / JetBrains (se usar)
+# =========================
+.idea/
+
+# =========================
+# VS Code extensions cache
+# =========================
+.history/

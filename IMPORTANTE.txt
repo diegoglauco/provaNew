@@ -1,0 +1,7 @@
+//Acabei tendo alguns problemas e não terminei, mas acho que o tempo é suficiente
+//Faltaram as validações e a WebApi
+//
+
+// Acabei não criando o MeuApp.Core para deixar mais controlado
+// ficará assim até o próximo ajuste, mas como é uma prova acho que não terá 
+// kkkkkkk
